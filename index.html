@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="ka">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Family - პრემიუმ სუპერმარკეტის გამოცდილება, ყოველდღიური ხარისხი, ახალი პროდუქცია და ოჯახისთვის შექმნილი შეთავაზებები.">
+  <title>Family | ყველაფერი ოჯახისთვის</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Noto+Sans+Georgian:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <div class="site-shell">
+    <header class="navbar" id="navbar">
+      <div class="container navbar__inner">
+        <a class="brand" href="#hero" aria-label="Family მთავარი">
+          <span class="brand__mark">
+            <img src="logo.jpg" alt="Family ლოგო">
+          </span>
+          <span class="brand__text">
+            <strong>Family</strong>
+            <small>ყველაფერი ოჯახისთვის</small>
+          </span>
+        </a>
+
+        <nav class="navbar__nav" aria-label="მთავარი ნავიგაცია">
+          <a class="nav-link active" href="#hero">მთავარი</a>
+          <a class="nav-link" href="#categories">კატეგორიები</a>
+          <a class="nav-link" href="#promotions">შეთავაზებები</a>
+          <a class="nav-link" href="#products">პროდუქცია</a>
+          <a class="nav-link" href="#branches">ფილიალები</a>
+          <a class="nav-link" href="#contact">კონტაქტი</a>
+        </nav>
+
+        <div class="navbar__actions">
+          <a class="button button--ghost navbar__cta" href="#promotions">დღის აქციები</a>
+          <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileMenu"
+            aria-label="მენიუს გახსნა">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu__panel">
+          <div class="mobile-menu__top">
+            <span>ნავიგაცია</span>
+            <button class="mobile-menu__close" id="menuClose" type="button" aria-label="მენიუს დახურვა">×</button>
+          </div>
+          <nav class="mobile-menu__nav" aria-label="მობილური ნავიგაცია">
+            <a href="#hero">მთავარი</a>
+            <a href="#categories">კატეგორიები</a>
+            <a href="#promotions">შეთავაზებები</a>
+            <a href="#value">რატომ Family</a>
+            <a href="#products">პროდუქცია</a>
+            <a href="#branches">ფილიალები</a>
+            <a href="#contact">კონტაქტი</a>
+          </nav>
+          <a class="button button--primary mobile-menu__cta" href="#branches">იპოვეთ უახლოესი ფილიალი</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="hero" data-section>
+        <div class="hero__bg" id="heroParallax"></div>
+        <div class="hero__overlay"></div>
+        <div class="hero__glow hero__glow--one"></div>
+        <div class="hero__glow hero__glow--two"></div>
+
+        <div class="container hero__layout">
+          <div class="hero__content">
+            <span class="eyebrow reveal" data-reveal>
+              <span class="eyebrow__dot"></span>
+              პრემიუმ ყოველდღიური შოპინგი საქართველოში
+            </span>
+
+            <h1 class="hero__title reveal" data-reveal data-delay="120">
+              ყოველდღიური
+              <span>სიხალისე</span>
+              და ხარისხი თქვენი ოჯახისათვის
+            </h1>
+
+            <p class="hero__lead reveal" data-reveal data-delay="220">
+              Family აერთიანებს ახალ პროდუქტს, თბილ მომსახურებას, 24/7 ხელმისაწვდომობას და
+              თანამედროვე სუპერმარკეტის კომფორტს, რომ ყოველდღიური ყიდვა უფრო მარტივი და სასიამოვნო იყოს.
+            </p>
+
+            <div class="hero__actions reveal" data-reveal data-delay="320">
+              <a class="button button--primary" href="#promotions">
+                გაეცანით შეთავაზებებს
+                <span aria-hidden="true">→</span>
+              </a>
+              <a class="button button--secondary" href="#branches">იპოვეთ უახლოესი ფილიალი</a>
+            </div>
+
+            <div class="hero__chips reveal" data-reveal data-delay="420">
+              <span class="hero-chip">ახალი მარაგი ყოველდღე</span>
+              <span class="hero-chip">24/7 მომსახურება</span>
+              <span class="hero-chip">ოჯახისთვის შექმნილი ფასები</span>
+            </div>
+          </div>
+
+          <aside class="hero__aside reveal" data-reveal data-delay="240">
+            <div class="hero-card hero-card--glass parallax-panel">
+              <div class="hero-card__header">
+                <span class="hero-card__label">Family Signature</span>
+                <span class="hero-card__status">ცოცხალი მარაგი</span>
+              </div>
+              <h2>გემოს, სითბოს და ყოველდღიური ნდობის სივრცე</h2>
+              <p>განახლებული ვიზუალური გამოცდილება იმავე ძლიერი განწყობით, რომელიც უკვე უყვართ თქვენს სტუმრებს.</p>
+
+              <div class="hero-metrics">
+                <div class="hero-metric">
+                  <strong data-counter="5000">0</strong>
+                  <span>პროდუქტი</span>
+                </div>
+                <div class="hero-metric">
+                  <strong data-counter="24">0</strong>
+                  <span>საათი</span>
+                </div>
+                <div class="hero-metric">
+                  <strong data-counter="10">0</strong>
+                  <span>ფილიალი</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-card hero-card--spotlight">
+              <div class="hero-card__media">
+                <img src="stuff.jpg" alt="Family გუნდი">
+              </div>
+              <div class="hero-card__body">
+                <span class="hero-card__label">რეალური Family</span>
+                <p>სანდო გუნდი, მეზობლური კომფორტი და თანამედროვე გარემო ერთ სივრცეში.</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <div class="hero__bottom">
+          <div class="container hero-strip reveal" data-reveal data-delay="420">
+            <div class="hero-strip__item">
+              <span>დღის არჩევანი</span>
+              <strong>ახალი ხილი და ბოსტნეული</strong>
+            </div>
+            <div class="hero-strip__item">
+              <span>Family Plus</span>
+              <strong>ოჯახური შეთავაზებები ყოველდღე</strong>
+            </div>
+            <div class="hero-strip__item">
+              <span>მომსახურება</span>
+              <strong>სწრაფი, თბილი და საიმედო</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--soft" id="categories" data-section>
+        <div class="container">
+          <div class="section-heading reveal" data-reveal>
+            <span class="section-kicker">კატეგორიები</span>
+            <h2>შერჩეული მიმართულებები ყოველდღიური საჭიროებებისთვის</h2>
+            <p>პროდუქტის კატეგორიები დალაგებულია ისე, რომ ვიზუალურადაც იგრძნობოდეს ხარისხი, სისუფთავე და მარტივი
+              არჩევანი.</p>
+          </div>
+
+          <div class="category-grid">
+            <article class="category-card category-card--wide reveal" data-reveal
+              style="--card-image:url('https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1200&q=80');">
+              <span class="category-card__tag">Fresh Daily</span>
+              <h3>ხილი და ბოსტნეული</h3>
+              <p>ყოველდღიურად განახლებული მარაგი სეზონური და პრემიუმ არჩევანით.</p>
+              <div class="category-card__meta">
+                <span>140+ პოზიცია</span>
+                <span>→</span>
+              </div>
+            </article>
+
+            <article class="category-card reveal" data-reveal data-delay="80"
+              style="--card-image:url('https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=900&q=80');">
+              <span class="category-card__tag">Curated</span>
+              <h3>სასმელები</h3>
+              <p>ყოველდღიური არჩევანი, საჩუქრის იდეები და ცივი სერვირების ხაზები.</p>
+              <div class="category-card__meta">
+                <span>90+ პოზიცია</span>
+                <span>→</span>
+              </div>
+            </article>
+
+            <article class="category-card reveal" data-reveal data-delay="140"
+              style="--card-image:url('https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80');">
+              <span class="category-card__tag">Warm Oven</span>
+              <h3>საცხობი</h3>
+              <p>ახალი პური, ხრაშუნა პასტრი და ოჯახური მაგიდისთვის მომზადებული არომატი.</p>
+              <div class="category-card__meta">
+                <span>35+ პოზიცია</span>
+                <span>→</span>
+              </div>
+            </article>
+
+            <article class="category-card reveal" data-reveal data-delay="200"
+              style="--card-image:url('https://images.unsplash.com/photo-1583258292688-d0213dc5a3a8?auto=format&fit=crop&w=900&q=80');">
+              <span class="category-card__tag">Everyday</span>
+              <h3>ყოველდღიური პროდუქტები</h3>
+              <p>მომხმარებლისთვის ნაცნობი ბრენდები და ჭკვიანურად შერჩეული აუცილებელი მარაგი.</p>
+              <div class="category-card__meta">
+                <span>300+ პოზიცია</span>
+                <span>→</span>
+              </div>
+            </article>
+
+            <article class="category-card reveal" data-reveal data-delay="260"
+              style="--card-image:url('https://images.unsplash.com/photo-1583947582886-f40ec95dd752?auto=format&fit=crop&w=900&q=80');">
+              <span class="category-card__tag">Care Home</span>
+              <h3>საყოფაცხოვრებო</h3>
+              <p>სისუფთავე, კომფორტი და ფუნქციური პროდუქტები ყოველდღიური რიტმისთვის.</p>
+              <div class="category-card__meta">
+                <span>80+ პოზიცია</span>
+                <span>→</span>
+              </div>
+            </article>
+
+            <article class="category-card reveal" data-reveal data-delay="320"
+              style="--card-image:url('https://images.unsplash.com/photo-1606787366850-de6330128bfc?auto=format&fit=crop&w=900&q=80');">
+              <span class="category-card__tag">Family Pack</span>
+              <h3>საოჯახო შეთავაზებები</h3>
+              <p>გადაჭარბებული ხმაურის გარეშე, ზუსტად იქ სადაც ფასიც და ხარისხიც თანაბრად მნიშვნელოვანია.</p>
+              <div class="category-card__meta">
+                <span>კვირის სელექცია</span>
+                <span>→</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--dark" id="promotions" data-section>
+        <div class="container">
+          <div class="section-heading section-heading--light reveal" data-reveal>
+            <span class="section-kicker">შეთავაზებები</span>
+            <h2>სარეკლამო კამპანიები, რომლებიც იაფფასიანად კი არა, ძლიერად გამოიყურება</h2>
+            <p>აქცენტი იქ, სადაც მომხმარებელი ნამდვილად გრძნობს ღირებულებას: სუფთა დიზაინი, მკაფიო მესიჯი და კარგი
+              შეთავაზება.</p>
+          </div>
+
+          <div class="promo-grid">
+            <article class="promo-card promo-card--large reveal" data-reveal>
+              <span class="promo-card__eyebrow">კვირის შეთავაზებები</span>
+              <h3>ოჯახისთვის საუკეთესო ფასები ყოველდღიური ხარისხის დათმობის გარეშე</h3>
+              <p>შერჩეული პროდუქტები სასურველ ფასად, თბილი ვიზუალითა და მკაფიო ღირებულებით.</p>
+              <a href="#products" class="text-link">იხილეთ პროდუქცია <span aria-hidden="true">→</span></a>
+            </article>
+
+            <article class="promo-card reveal" data-reveal data-delay="120">
+              <span class="promo-card__eyebrow">ახალი პროდუქცია</span>
+              <h3>ახალი მარაგი დილითვე, უკეთესი არჩევანი მთელი დღის განმავლობაში</h3>
+              <a href="#value" class="text-link">რატომ Family <span aria-hidden="true">→</span></a>
+            </article>
+
+            <article class="promo-card promo-card--accent reveal" data-reveal data-delay="220">
+              <span class="promo-card__eyebrow">დღის აქციები</span>
+              <h3>მოკლე, ეფექტური და თვალში საცემი შეთავაზებები სწრაფი გადაწყვეტილებისთვის</h3>
+              <a href="#branches" class="text-link">ფილიალების ნახვა <span aria-hidden="true">→</span></a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="value" data-section>
+        <div class="container">
+          <div class="value-top">
+            <div class="section-heading reveal" data-reveal>
+              <span class="section-kicker">რატომ Family</span>
+              <h2>მაღალი ნდობა, მარტივი ყოველდღიურობა და თბილი მომსახურება ერთ სივრცეში</h2>
+              <p>Family არის მეზობლური სუპერმარკეტი პრემიუმ მიდგომით: სისუფთავე, შერჩევა, სიჩქარე და ოჯახური კომფორტი.
+              </p>
+            </div>
+
+            <div class="stats-card reveal" data-reveal data-delay="120">
+              <div class="stats-card__row">
+                <div>
+                  <strong data-counter="5000">0</strong>
+                  <span>პროდუქტი</span>
+                </div>
+                <div>
+                  <strong data-counter="24">0</strong>
+                  <span>საათი მომსახურება</span>
+                </div>
+                <div>
+                  <strong data-counter="10">0</strong>
+                  <span>ფილიალი</span>
+                </div>
+                <div>
+                  <strong data-counter="365">0</strong>
+                  <span>დღე ახალი მარაგი</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="value-grid">
+            <article class="value-card reveal" data-reveal>
+              <span class="value-card__icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 13c4.5-.4 6.7-2.2 8-7 1.3 4.8 3.5 6.6 8 7-4.5.4-6.7 2.2-8 7-1.3-4.8-3.5-6.6-8-7Z"></path>
+                </svg>
+              </span>
+              <h3>ყოველდღიური სიხალასე</h3>
+              <p>ახალი ხილი, ბოსტნეული და შერჩეული პროდუქცია მყარი ვიზუალური და რეალური ხარისხით.</p>
+            </article>
+
+            <article class="value-card reveal" data-reveal data-delay="90">
+              <span class="value-card__icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M6 12h12M12 6v12"></path>
+                  <circle cx="12" cy="12" r="9"></circle>
+                </svg>
+              </span>
+              <h3>24/7 ხელმისაწვდომობა</h3>
+              <p>როცა ოჯახს სჭირდება, Family მზად არის სწრაფი, სტაბილური და მოსახერხებელი სერვისით.</p>
+            </article>
+
+            <article class="value-card reveal" data-reveal data-delay="180">
+              <span class="value-card__icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 8h16v10H4z"></path>
+                  <path d="M8 8V6a4 4 0 0 1 8 0v2"></path>
+                </svg>
+              </span>
+              <h3>სანდო ფასები</h3>
+              <p>გამჭვირვალე შეთავაზებები, ოჯახზე ორიენტირებული პაკეტები და მკაფიო ფასდადება.</p>
+            </article>
+
+            <article class="value-card reveal" data-reveal data-delay="270">
+              <span class="value-card__icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 19h16"></path>
+                  <path d="M7 15 11 11l3 3 4-5"></path>
+                </svg>
+              </span>
+              <h3>სწრაფი მომსახურება</h3>
+              <p>კომფორტული გადაადგილება, სწრაფი გატარება და მომხმარებლისადმი თბილი დამოკიდებულება.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--soft" id="products" data-section>
+        <div class="container">
+          <div class="products-top">
+            <div class="section-heading reveal" data-reveal>
+              <span class="section-kicker">რჩეული პროდუქცია</span>
+              <h2>პროდუქციის პრემიუმ პრეზენტაცია, რომელიც ვიზუალურადაც მადისაღმძვრელი და კომერციულად ძლიერია</h2>
+              <p>ეს ჯერ სრულ e-commerce მოდულს არ ცვლის, მაგრამ მკაფიოდ აჩვენებს პროდუქტის ხარისხს, კატეგორიას და
+                Family-ს სტილს.</p>
+            </div>
+            <div class="product-controls reveal" data-reveal data-delay="120">
+              <button class="product-control" type="button" data-scroll-products="-1"
+                aria-label="წინა პროდუქტები">←</button>
+              <button class="product-control" type="button" data-scroll-products="1"
+                aria-label="შემდეგი პროდუქტები">→</button>
+            </div>
+          </div>
+
+          <div class="products-rail" id="productsRail">
+            <article class="product-card product-card--featured reveal" data-reveal>
+              <div class="product-card__image">
+                <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1000&q=80"
+                  alt="ახალი ხილი">
+              </div>
+              <div class="product-card__content">
+                <span class="product-card__badge">Fresh Selection</span>
+                <h3>სეზონური ხილის კოლექცია</h3>
+                <p>დაბალანსებული ვიზუალური პრეზენტაცია, ბუნებრივი ფერები და მზადყოფნა ოჯახის სუფრისთვის.</p>
+                <div class="product-card__price">
+                  <strong>₾4.90-დან</strong>
+                  <span>დღის კატეგორია</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card reveal" data-reveal data-delay="80">
+              <div class="product-card__image">
+                <img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?auto=format&fit=crop&w=900&q=80"
+                  alt="საცხობი">
+              </div>
+              <div class="product-card__content">
+                <span class="product-card__badge">Bake Today</span>
+                <h3>ახალი პური და პასტრი</h3>
+                <div class="product-card__price">
+                  <strong>₾1.80-დან</strong>
+                  <span>საცხობი</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card reveal" data-reveal data-delay="140">
+              <div class="product-card__image">
+                <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+                  alt="რძის პროდუქტები">
+              </div>
+              <div class="product-card__content">
+                <span class="product-card__badge">Daily Essentials</span>
+                <h3>რძის ხაზის რჩეული არჩევანი</h3>
+                <div class="product-card__price">
+                  <strong>₾2.50-დან</strong>
+                  <span>ყოველდღიური</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card reveal" data-reveal data-delay="200">
+              <div class="product-card__image">
+                <img src="https://images.unsplash.com/photo-1566454825481-9c2d94d18d59?auto=format&fit=crop&w=900&q=80"
+                  alt="სასმელები">
+              </div>
+              <div class="product-card__content">
+                <span class="product-card__badge">Cold Choice</span>
+                <h3>ცივი სასმელები და ოჯახური პაკეტები</h3>
+                <div class="product-card__price">
+                  <strong>₾3.20-დან</strong>
+                  <span>სასმელები</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card reveal" data-reveal data-delay="260">
+              <div class="product-card__image">
+                <img src="https://images.unsplash.com/photo-1583258292688-d0213dc5a3a8?auto=format&fit=crop&w=900&q=80"
+                  alt="ოჯახური კალათა">
+              </div>
+              <div class="product-card__content">
+                <span class="product-card__badge">Family Pack</span>
+                <h3>კვირის საოჯახო კალათა</h3>
+                <div class="product-card__price">
+                  <strong>₾24.90</strong>
+                  <span>სპეც. შეთავაზება</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--story" id="story" data-section>
+        <div class="container story-layout">
+          <div class="story-media reveal" data-reveal>
+            <figure class="story-media__primary parallax-panel">
+              <img src="stuff.jpg" alt="Family გუნდი და ფილიალი">
+            </figure>
+            <div class="story-media__badge">
+              <img src="logo.jpg" alt="Family ლოგო">
+              <span>რეალური ბრენდი. რეალური გარემო.</span>
+            </div>
+          </div>
+
+          <div class="story-copy reveal" data-reveal data-delay="120">
+            <span class="section-kicker">Family გამოცდილება</span>
+            <h2>შოპინგი, რომელიც ერთდროულად არის კომფორტული, სუფთა და ემოციურად თბილი</h2>
+            <p>
+              Family-ს სივრცე შექმნილია იმისთვის, რომ ყოველდღიური არჩევანი გადაიქცეს სასიამოვნო გამოცდილებად:
+              ხარისხიანი გარემო, მოწესრიგებული თაროები, ადამიანური სერვისი და ოჯახზე მორგებული შეთავაზებები.
+            </p>
+            <p>
+              ეს არის ბრენდის ისტორია არა ხმაურიანი დეკორით, არამედ ძლიერი ატმოსფეროთი, რომელიც შიგნიდან ნდობას ქმნის.
+            </p>
+
+            <div class="story-points">
+              <span>სანდო გარემო</span>
+              <span>მეგობრული მომსახურება</span>
+              <span>სწრაფი ყოველდღიური შოპინგი</span>
+            </div>
+
+            <a class="button button--primary" href="#contact">გაიგეთ მეტი Family-ზე</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--band" id="services" data-section>
+        <div class="container">
+          <div class="service-strip">
+            <article class="service-pill reveal" data-reveal>
+              <strong>სწრაფი მომსახურება</strong>
+              <span>დროის დაზოგვა ყოველ ვიზიტზე</span>
+            </article>
+            <article class="service-pill reveal" data-reveal data-delay="70">
+              <strong>24/7 ხელმისაწვდომობა</strong>
+              <span>ნებისმიერ დროს კომფორტული შოპინგი</span>
+            </article>
+            <article class="service-pill reveal" data-reveal data-delay="140">
+              <strong>ოჯახური შეთავაზებები</strong>
+              <span>გონივრული ფასი სასურველ კალათაზე</span>
+            </article>
+            <article class="service-pill reveal" data-reveal data-delay="210">
+              <strong>ახალი მარაგი ყოველდღე</strong>
+              <span>სისუფთავე და უწყვეტი განახლება</span>
+            </article>
+            <article class="service-pill reveal" data-reveal data-delay="280">
+              <strong>ფართო არჩევანი</strong>
+              <span>საჭირო ბრენდები ერთ სივრცეში</span>
+            </article>
+            <article class="service-pill reveal" data-reveal data-delay="350">
+              <strong>კომფორტული შოპინგი</strong>
+              <span>ცხადი ნავიგაცია და მოსახერხებელი განლაგება</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="branches" data-section>
+        <div class="container branches-layout">
+          <div class="branches-copy reveal" data-reveal>
+            <span class="section-kicker">ფილიალები</span>
+            <h2>Family უკვე იქ არის, სადაც თქვენს ოჯახს ყოველდღიური კომფორტი სჭირდება</h2>
+            <p>ქალაქის სხვადასხვა უბანში განთავსებული ფილიალები ერთნაირად ხარისხიან გარემოს, მეგობრულ სერვისსა და სწრაფ
+              ხელმისაწვდომობას გთავაზობთ.</p>
+            <a class="button button--secondary" href="#contact">იხილეთ ყველა ფილიალი</a>
+          </div>
+
+          <div class="branches-map reveal" data-reveal data-delay="120">
+            <div class="branches-map__grid"></div>
+            <div class="branches-map__pin branches-map__pin--one">ვარკეთილი</div>
+            <div class="branches-map__pin branches-map__pin--two">გლდანი</div>
+            <div class="branches-map__pin branches-map__pin--three">ისანი</div>
+          </div>
+        </div>
+
+        <div class="container branch-cards">
+          <article class="branch-card reveal" data-reveal>
+            <div class="branch-card__top">
+              <span>ვარკეთილი</span>
+              <strong>24/7</strong>
+            </div>
+            <h3>Family Varketili</h3>
+            <p>ყოველდღიური საჭიროებების სწრაფი და კომფორტული გადაწყვეტა უბნის ცენტრში.</p>
+            <ul>
+              <li>ახალი პროდუქცია ყოველდღე</li>
+              <li>სწრაფი მომსახურება</li>
+              <li>საოჯახო შეთავაზებები</li>
+            </ul>
+          </article>
+
+          <article class="branch-card reveal" data-reveal data-delay="120">
+            <div class="branch-card__top">
+              <span>ისანი</span>
+              <strong>07:00 - 00:00</strong>
+            </div>
+            <h3>Family Isani</h3>
+            <p>მაღალი ტრაფიკისთვის ოპტიმიზებული სივრცე მკაფიო ნავიგაციით და ფართო არჩევანით.</p>
+            <ul>
+              <li>საცხობი და სწრაფი ხაზები</li>
+              <li>ცივი სასმელების სექცია</li>
+              <li>ყოველდღიური ფასები</li>
+            </ul>
+          </article>
+
+          <article class="branch-card reveal" data-reveal data-delay="240">
+            <div class="branch-card__top">
+              <span>გლდანი</span>
+              <strong>24/7</strong>
+            </div>
+            <h3>Family Gldani</h3>
+            <p>მეზობლური სერვისის და თანამედროვე სუპერმარკეტის შეგრძნებების დაბალანსებული კომბინაცია.</p>
+            <ul>
+              <li>ოჯახური კალათა</li>
+              <li>საყოფაცხოვრებო ზონა</li>
+              <li>ღამის ხელმისაწვდომობა</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section--soft" id="future" data-section>
+        <div class="container future-layout">
+          <div class="future-copy reveal" data-reveal>
+            <span class="section-kicker">შემდეგი ნაბიჯი</span>
+            <h2>Delivery, loyalty და mobile convenience - ბრენდის განვითარება უკვე ჩანს</h2>
+            <p>Family-ს ციფრული გაფართოება შეიძლება გახდეს ახალი სერვისების მშვიდი, მაგრამ ძლიერი დანამატი: სწრაფი
+              ხელახალი შეკვეთა, პირადი შეთავაზებები და ერთგულების პროგრამა.</p>
+
+            <div class="future-list">
+              <div>
+                <strong>პირადი შეთავაზებები</strong>
+                <span>თქვენს კალათაზე მორგებული კამპანიები</span>
+              </div>
+              <div>
+                <strong>სწრაფი გადაკვეთა</strong>
+                <span>მობილურიდან ფილიალისა და მარაგის სწრაფი ნახვა</span>
+              </div>
+              <div>
+                <strong>ლოიალობის სისტემა</strong>
+                <span>ქულები, ბონუსები და განმეორებითი არჩევანის სტიმული</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="future-phone reveal" data-reveal data-delay="140">
+            <div class="phone-frame">
+              <div class="phone-frame__screen">
+                <img src="photo.jpg" alt="Family მობილური გამოცდილების ილუსტრაცია">
+              </div>
+            </div>
+            <div class="future-floating-card">
+              <span>Family Plus</span>
+              <strong>პერსონალური შეთავაზებები და სწრაფი შეკვეთა</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section cta-band" id="contact" data-section>
+        <div class="container cta-band__inner reveal" data-reveal>
+          <div>
+            <span class="section-kicker section-kicker--light">Family</span>
+            <h2>ისიამოვნეთ ყოველდღიური ხარისხით და იპოვეთ თქვენი უახლოესი Family</h2>
+            <p>მომდევნო ვიზიტი შეიძლება იყოს უფრო სწრაფი, უფრო თბილი და უფრო გემრიელი.</p>
+          </div>
+          <div class="cta-band__actions">
+            <a class="button button--primary" href="#branches">იპოვეთ ფილიალი</a>
+            <a class="button button--secondary button--secondary-light" href="#promotions">შეთავაზებების ნახვა</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <a class="brand brand--footer" href="#hero">
+            <span class="brand__mark">
+              <img src="logo.jpg" alt="Family ლოგო">
+            </span>
+            <span class="brand__text">
+              <strong>Family</strong>
+              <small>ყველაფერი ოჯახისთვის</small>
+            </span>
+          </a>
+          <p>პრემიუმ სუპერმარკეტის ატმოსფერო, ოჯახური სერვისი და ყოველდღიური სიხალისე თანამედროვე ქართული რითეილისთვის.
+          </p>
+        </div>
+
+        <div class="footer__col">
+          <h3>ნავიგაცია</h3>
+          <a href="#categories">კატეგორიები</a>
+          <a href="#promotions">შეთავაზებები</a>
+          <a href="#products">პროდუქცია</a>
+          <a href="#branches">ფილიალები</a>
+        </div>
+
+        <div class="footer__col">
+          <h3>კონტაქტი</h3>
+          <a href="tel:+995577292424">+995 577 29 24 24</a>
+          <a href="#">თბილისი, საქართველო</a>
+          <a href="#">info@family.ge</a>
+          <span>24/7 შერჩეულ ფილიალებში</span>
+        </div>
+
+        <div class="footer__col">
+          <h3>სოციალური</h3>
+          <div class="socials">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="Facebook">FB</a>
+            <a href="#" aria-label="TikTok">TT</a>
+          </div>
+          <div class="footer__hours">
+            <strong>სამუშაო საათები</strong>
+            <span>ყოველდღე: 08:00 - 00:00</span>
+            <span>24/7 ლოკაციები: Family Selected</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="container footer__bottom">
+        <span>© <span id="year"></span> Family. ყველა უფლება დაცულია.</span>
+        <span>შემუშავებულია Family-ის პრემიუმ ვებ გამოცდილებისთვის.</span>
+      </div>
+    </footer>
+  </div>
+</body>
+
+</html>
